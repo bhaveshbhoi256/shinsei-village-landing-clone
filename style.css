@@ -168,14 +168,14 @@ img {
     height: 40px;
 }
 li a{
-     text-decoration: none;    /* 2. Removes the underline */
+     text-decoration: none;    
   color: inherit;  
 }
 #nav li{
     list-style-type: none;
 }
 
-/* ===== Responsive ===== */
+
 
 @media (max-width: 1024px) {
     #hero-title{
@@ -248,9 +248,3 @@ li a{
     }
 }
 
-/* .montserrat-font1 {
-  font-family: "Montserrat", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: 500;
-  font-style: normal;
-} */
