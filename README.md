@@ -3,7 +3,7 @@
 
 ![Shinsei Village Landing Page Preview](./assets/preview.png)
 
-**Live Demo:** [shinsei-village-landing-clone]([https://<username>.github.io/<repo-name>/](https://bhaveshbhoi256.github.io/shinsei-village-landing-clone/))
+**Live Demo:** [shinsei-village-landing-clone] ([https://<username>.github.io/<repo-name>/](https://bhaveshbhoi256.github.io/shinsei-village-landing-clone/))
 
 A recreation of a Web3 NFT project's landing page, built to practice real-world layout problems — flexbox positioning, responsive breakpoints, and working with fixed design assets instead of a blank canvas.
 
